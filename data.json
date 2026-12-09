@@ -1,0 +1,136 @@
+{
+  "brandName": "Goodworks Solutions and Consulting",
+  "tagline": "Developing People. Transforming Education. Creating Solutions.",
+  "heroSubheadline": "We turn real-world educational and operational challenges into practical digital tools, frameworks, and consulting solutions that help people work smarter, learn deeper, and grow with purpose.",
+  "primaryCtaText": "Contact Us for Digital Solutions & Consulting",
+  "secondaryCtaText": "Explore Our Works",
+  "laptopCtaText": "Buy a Laptop (Pay on Delivery)",
+  "valuePillars": [
+    {
+      "title": "Practical Systems Over Theory",
+      "description": "Every digital tool, framework, and consulting recommendation is built to solve real everyday bottlenecks and deliver usable results."
+    },
+    {
+      "title": "Simplicity That Empowers People",
+      "description": "Technology should never feel confusing. We craft clean, accessible solutions that work smoothly in real-world environments."
+    },
+    {
+      "title": "Character Meets Competence",
+      "description": "We pair creative problem-solving and technical skill with integrity, discipline, and genuine care for the people we serve."
+    }
+  ],
+  "aboutTitle": "About Goodworks Solutions and Consulting",
+  "aboutParagraphs": [
+    "Goodworks Solutions and Consulting is an education, leadership, and innovation company committed to developing people, empowering educators, and creating practical solutions to real-world challenges.",
+    "We believe that meaningful development requires more than the acquisition of knowledge. It requires character, competence, creativity, leadership, and the ability to apply knowledge to solve problems. Guided by this belief, we design and deliver innovative training programmes, educational frameworks, and technology-driven solutions that equip individuals and institutions to thrive in a rapidly changing world.",
+    "Our primary focus is on educational leadership and development. We work with students to cultivate strong character, discover their potential, develop essential life skills, and build the competence required for personal, academic, and professional success. We also support teachers and educational institutions through professional development programmes that promote effective teaching, creative instruction, STEM education, and the practical integration of artificial intelligence and emerging technologies into learning.",
+    "Beyond training, we develop innovative educational tools, digital learning resources, and application-based solutions that address challenges in teaching, learning, assessment, and educational management. By combining research, technology, creativity, and practical experience, we seek to make education more engaging, relevant, accessible, and impactful.",
+    "While education remains our primary area of focus, we also provide selected digital solutions and consulting services to individuals, businesses, and organisations seeking practical ways to improve their operations, communicate effectively, and embrace technological innovation."
+  ],
+  "missionStatement": "To develop people, transform educational practice, and create innovative solutions that empower individuals and institutions to achieve meaningful and sustainable growth.",
+  "focusAreas": [
+    {
+      "title": "Leadership & Character Development",
+      "valueNote": "Builds purpose, discipline, and sound decision-making.",
+      "description": "Cultivating character education, student leadership, critical thinking, career discovery, and practical life skills for lasting personal growth."
+    },
+    {
+      "title": "Teacher Development & Educational Innovation",
+      "valueNote": "Elevates instruction, STEM, and practical AI use.",
+      "description": "Supporting educators and institutions with creative teaching approaches, STEM learning, instructional design, and responsible AI integration."
+    },
+    {
+      "title": "Educational Tools & Frameworks",
+      "valueNote": "Turns everyday classroom and school needs into usable systems.",
+      "description": "Creating practical apps, structured educational frameworks, and learning resources that improve teaching, assessment, and educational management."
+    },
+    {
+      "title": "Digital Solutions & Consulting",
+      "valueNote": "Helps individuals and organisations operate smarter.",
+      "description": "Delivering tailored web applications, digital communication tools, and practical consulting that improve workflows and organisational effectiveness."
+    }
+  ],
+  "coreValues": [
+    {
+      "name": "Character",
+      "description": "Promoting integrity, responsibility, discipline, and ethical conduct."
+    },
+    {
+      "name": "Competence",
+      "description": "Developing the knowledge and skills required for effective performance."
+    },
+    {
+      "name": "Innovation",
+      "description": "Challenging conventional approaches and creating better solutions."
+    },
+    {
+      "name": "Excellence",
+      "description": "Pursuing quality, continuous improvement, and meaningful results."
+    }
+  ],
+  "contact": {
+    "headline": "Need a Digital Solution or Consulting Partner?",
+    "subtext": "Reach out to discuss custom web apps, digital tools, educational technology, or consulting tailored to your goals.",
+    "email": "goodworksolutionsconsulting@gmail.com",
+    "whatsapp": "2347088920908",
+    "whatsappDisplay": "+234 708 892 0908"
+  },
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Digital Workflow & Web App Solutions",
+      "category": "Digital Solutions",
+      "valueBadge": "Value: Streamlines daily operations & visibility",
+      "description": "Custom web applications and practical digital tools built for simplicity, speed, and reliable everyday use.",
+      "image": "",
+      "ctaLabel": "Inquire About This",
+      "ctaUrl": "#contact"
+    },
+    {
+      "id": "proj-2",
+      "title": "Educational Frameworks & Learning Tools",
+      "category": "Education & Frameworks",
+      "valueBadge": "Value: Bridges character, teaching & practical learning",
+      "description": "Structured frameworks and digital learning resources designed to strengthen student growth, instruction, and school systems.",
+      "image": "",
+      "ctaLabel": "Request Details",
+      "ctaUrl": "#contact"
+    },
+    {
+      "id": "proj-3",
+      "title": "Publications & Practical Guides",
+      "category": "Publications",
+      "valueBadge": "Value: Actionable ideas you can apply right away",
+      "description": "Thoughtful books and guides focused on management, focus, leadership, and personal or organisational effectiveness.",
+      "image": "",
+      "ctaLabel": "Ask About Publications",
+      "ctaUrl": "#contact"
+    }
+  ],
+  "laptopStore": {
+    "title": "Goodworks Laptop Store",
+    "subtitle": "Tested, reliable laptops for students, educators, professionals, and businesses — with Payment on Delivery.",
+    "pageLimit": 6,
+    "items": [
+      {
+        "id": "lap-1",
+        "name": "HP EliteBook 840 G5 (Core i5, 8GB RAM, 256GB SSD)",
+        "price": "₦320,000",
+        "condition": "UK Used • Grade A",
+        "inStock": true,
+        "description": "Slim aluminium business laptop with backlit keyboard, sharp 14-inch display, and solid battery life—ideal for teaching, office work, and daily productivity.",
+        "image": ""
+      },
+      {
+        "id": "lap-2",
+        "name": "Dell Latitude 5400 (Core i5 8th Gen, 8GB RAM, 256GB SSD)",
+        "price": "₦295,000",
+        "condition": "UK Used • Grade A",
+        "inStock": true,
+        "description": "Durable, fast-booting laptop built for students, researchers, and everyday multitasking with reliable battery backup.",
+        "image": ""
+      }
+    ]
+  },
+  "adminPin": "2026"
+}
